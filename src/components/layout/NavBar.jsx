@@ -35,7 +35,7 @@ const NavBar = () => {
           </ul>)}
         </div>
         <div className='hidden md:block'>
-            <button className='hidden md:block px-3 text-sm/6 text-amber-950 border border-amber-950 rounded-3xl hover:text-white hover:bg-amber-950 duration-300 ease-in-out'>Enquire on WhatsApp</button>
+            <a href="https://wa.me/2348088560328"><button className='hidden md:block px-3 text-sm/6 text-amber-950 border border-amber-950 rounded-3xl hover:text-white hover:bg-amber-950 duration-300 ease-in-out'>Enquire on WhatsApp</button></a>
         </div>
     </nav>
   )

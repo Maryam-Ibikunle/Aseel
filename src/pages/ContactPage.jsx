@@ -7,7 +7,7 @@ const ContactPage = () => {
   return (
     <div className='min-h-screen'>
         <NavBar/>
-        <div className='mt-10 flex flex-col md:flex-row p-6 lg:px-8 justify-between sm:mt-40'>
+        <div className='mt-10 flex flex-col md:flex-row p-6 lg:px-8 justify-between sm:mt-40 gap-5 sm:gap-10'>
             <div className='md:max-w-1/2 flex flex-col gap-7'>
                 <div >
                     <h2 className='font-serif font-semibold text-3xl text-gray-800'>{contactInformation[0].content}</h2>
@@ -35,14 +35,15 @@ const ContactPage = () => {
                     <h3 className='text-[12px] text-gray-700 font-semibold'>SOCIALS</h3>
                     <p className='text-gray-900 text-sm/8'>INSTAGRAM: {contactInformation[4].content}</p>
                 </div>
-                <img src={fabric} alt="Fabric" className='rounded-xl'/>
+                
             </div>
+            <img src={fabric} alt="Fabric" className='rounded-2xl md:w-3/5 lg:w-1/2 '/>
 
-           <form className='bg-gray-100 border-gray-300 rounded-sm p-5'>
+           {/* <form className='bg-gray-100 border-gray-300 rounded-sm p-5'>
                 <p>Send an Enquiry</p>
                 <label htmlFor="fullname">FULL NAME</label>
                 <input type="text" id='fullname' className='border-black bg-yellow-300'/>
-            </form> 
+            </form>  */}
         </div>
         <Footer/>
     </div>
